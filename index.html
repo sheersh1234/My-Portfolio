@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheersh Kathuria | Personal Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Sheersh Kathuria</div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hello, I'm <span class="highlight">Sheersh Kathuria</span></h1>
+            <p class="hero-subtitle">B.Tech Computer Science Engineering Student | Web Developer | AI Enthusiast</p>
+            <p class="hero-description">Passionate about building modern web applications, exploring Artificial Intelligence, and solving real-world problems through technology. I enjoy creating responsive, user-friendly applications and continuously learning new technologies to improve my software development skills.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-container">
+                        <img id="profileImage" src="" alt="Profile Photo" class="profile-photo" style="display: none;">
+                        <div id="imagePlaceholder" class="image-placeholder">
+                            <svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="100" cy="100" r="100" fill="#e0e0e0"/>
+                                <circle cx="100" cy="80" r="40" fill="#bdbdbd"/>
+                                <ellipse cx="100" cy="160" rx="60" ry="40" fill="#bdbdbd"/>
+                            </svg>
+                        </div>
+                        <input type="file" id="photoUpload" accept="image/jpeg,image/jpg,image/png,image/webp" style="display: none;">
+                        <label for="photoUpload" class="upload-btn">
+                            Upload Photo
+                        </label>
+                        <button id="removePhoto" class="remove-btn" style="display: none;">Remove</button>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>About Me</h3>
+                    <p>Hi, I'm Sheersh Kathuria, a B.Tech Computer Science Engineering student at Delhi Technical Campus (Affiliated to GGSIPU). I have a strong interest in software development, web development, Artificial Intelligence, and problem solving. Through academic projects, internships, and continuous learning, I have gained practical experience in building responsive web applications and developing technical solutions. I enjoy working with modern technologies, writing clean and maintainable code, and continuously improving my skills. My goal is to build impactful software while growing as a professional software developer.</p>
+                    
+                    <div class="education">
+                        <h4>Education</h4>
+                        <div class="education-item">
+                            <strong>Bachelor of Technology (B.Tech) in Computer Science Engineering</strong>
+                            <p>Delhi Technical Campus (Affiliated to GGSIPU) | Expected Graduation: 2028</p>
+                        </div>
+                        <div class="education-item">
+                            <strong>Senior Secondary (CBSE)</strong>
+                            <p>Shardein School, Muzaffarnagar</p>
+                        </div>
+                        <div class="education-item">
+                            <strong>Secondary (CBSE)</strong>
+                            <p>Shardein School, Muzaffarnagar</p>
+                        </div>
+                    </div>
+
+                    <div class="skills">
+                        <h4>Technical Skills</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Data Structures</span>
+                            <span class="skill-tag">OOP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Smart Resume Analyzer</h3>
+                        <p>Developed an AI-powered web application that analyzes resumes, provides ATS compatibility scores, identifies missing keywords, and generates AI-assisted resume improvements through an intuitive and responsive interface.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>OpenAI API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://smart-resume-analyzer-ashen.vercel.app/login" target="_blank" class="project-link">View Live</a>
+                            <a href="https://github.com/sheersh1234/Smart-Resume-Analyzer" target="_blank" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <a href="https://drive.google.com/file/d/1rtVwQEycRSDubdQdRFo2T-ArAXjQvZRc/view?usp=drive_link" target="_blank" class="certification-card-link">
+                    <div class="certification-card">
+                        <h3>Introduction to Artificial Intelligence</h3>
+                        <p>Comprehensive course covering AI fundamentals, machine learning concepts, and practical applications.</p>
+                        <span class="view-certificate">View Certificate →</span>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/11sbiPICaYoAWnoQg5Zqh5qNXaM1G_0m1/view?usp=drive_link" target="_blank" class="certification-card-link">
+                    <div class="certification-card">
+                        <h3>Data Analytics Job Simulation – Deloitte</h3>
+                        <p>Completed practical business data analysis tasks, worked with data visualization concepts, and improved analytical thinking.</p>
+                        <span class="view-certificate">View Certificate →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-grid">
+                <a href="https://drive.google.com/file/d/1N7cxC0UvR09LCUfQryGIrb1SeP7q4yCy/view?usp=drive_link" target="_blank" class="experience-card-link">
+                    <div class="experience-card">
+                        <h3>Content Writer Intern – Travenjo (Remote)</h3>
+                        <p>Created high-quality content, collaborated with the content team, and improved communication and research skills.</p>
+                        <span class="view-certificate">View Certificate →</span>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/11sbiPICaYoAWnoQg5Zqh5qNXaM1G_0m1/view?usp=drive_link" target="_blank" class="experience-card-link">
+                    <div class="experience-card">
+                        <h3>Data Analytics Job Simulation – Deloitte</h3>
+                        <p>Completed practical business data analysis tasks, worked with data visualization concepts, and improved analytical thinking and problem-solving skills.</p>
+                        <span class="view-certificate">View Certificate →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:sheershkathuria@gmail.com" class="contact-link">sheershkathuria@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Delhi, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <a href="tel:+917302249133" class="contact-link">+91 73022 49133</a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/sheersh1234" target="_blank" class="social-link">GitHub</a>
+                        <a href="https://linkedin.com/in/sheersh-kathuria-40980632a" target="_blank" class="social-link">LinkedIn</a>
+                    </div>
+                    <div class="resume-download">
+                        <a href="#" class="btn btn-primary resume-btn" download>Download Resume</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sheersh Kathuria. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
